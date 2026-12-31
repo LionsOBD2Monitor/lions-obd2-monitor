@@ -8,20 +8,44 @@
 
 ## Ελληνικά
 
-Εφαρμογή Android για Peugeot με κινητήρα BlueHDi(Πιθανόν και άλλα μοτέρ, αλλά δεν έχει ελεγθεί). Δείχνει ζωντανά turbo, φίλτρο DPF, μπεκ, θερμοκρασίες και βλάβες μέσω adapter ELM327.
+Εφαρμογή Android για Peugeot με κινητήρα BlueHDi. Δείχνει ζωντανά turbo, φίλτρο DPF, μπεκ, θερμοκρασίες και βλάβες μέσω adapter ELM327.
 
 **Τι χρειάζεσαι**
 - Κινητό με Android 7.0 ή νεότερο και Bluetooth LE
-- Adapter ELM327 1.5v και 2.2v με Bluetooth (Οι κλώνοι 2.1 δεν δουλεύουν)
+- Adapter ELM327 1.5v και 2.2v με Bluetooth
 
-Έχει δοκιμαστεί στο Peugeot 308 1.6 BlueHDi 120HP 2016(DV6F) με εγκέφαλο Bosch EDC17C60 με adapter Viecar 2.2v. Σε άλλα μοντέλα μπορεί να λείπουν κάποιες τιμές.
+Έχει δοκιμαστεί στο Peugeot 308/5008 1.6 BlueHDi 120HP (DV6F) με εγκέφαλο EDC17C60 με adapter Viecar. Σε άλλα μοντέλα μπορεί να λείπουν κάποιες τιμές. Δοκιμάστε και σε άλλα μοντέλα της PSA και στείλτε μου feedback με το αποτέλεσμά σας ή ακόμα καλύτερα και logging μαζί στο email: spysoumi@gmail.com
 
 **Εγκατάσταση**
 1. Άνοιξε τον σύνδεσμο της λήψης από το κινητό και κατέβασε το αρχείο `.apk`.
-2. Άνοιξέ το. Αν το ζητήσει το Android, επίτρεψε την εγκατάσταση από τον browser σου.
+2. Άνοιξέ το. Αν το ζητήσει το Android, επίτρεψε την εγκατάσταση από τον browser σου. Εάν σου ζητήσει σάρωση για ιούς μπορείς να το κάνεις.
 3. Για ενημέρωση, εγκατάστησε τη νέα έκδοση πάνω από την παλιά, χωρίς απεγκατάσταση.
 
-Η δοκιμή είναι δωρεάν για 3 ημέρες. Κατέβαζε την εφαρμογή μόνο από αυτή τη σελίδα.
+### 🎉 100% δωρεάν, για όλους!
+
+Το **Lions OBD2 Monitor** ξεκίνησε από μεράκι 🔧, με πολλά ξενύχτια 🌙, αμέτρητους καφέδες ☕ και ακόμα περισσότερα χιλιόμετρα δοκιμών 🛣️.
+
+Και τώρα είναι **δικό σου**. 🎁
+
+✅ Χωρίς συνδρομές<br>
+✅ Χωρίς κλειδωμένες λειτουργίες<br>
+✅ Χωρίς ημερομηνία λήξης
+
+#### ❤️ Σου άρεσε; Κέρασέ με έναν καφέ!
+
+Αν η εφαρμογή σε βοήθησε, σε γλίτωσε από μια βόλτα στο συνεργείο ή απλώς τη χάρηκες, μπορείς να πεις ένα «ευχαριστώ» με μια μικρή δωρεά. 🙏
+
+1. 📱 Άνοιξε την εφαρμογή: **Ρυθμίσεις → ☕ Κέρασέ με έναν καφέ**
+2. ✉️ Στείλε το έτοιμο email
+3. 💶 Θα σου απαντήσω με τα στοιχεία για **Revolut** ή **IRIS**
+
+Η δωρεά είναι **εντελώς προαιρετική**. Η εφαρμογή δουλεύει ακριβώς το ίδιο για όλους. 🤝
+
+⭐ Δεν θέλεις να δώσεις χρήματα; Πάτα **Star** στην [αρχική σελίδα](https://github.com/LionsOBD2Monitor/lions-obd2-monitor) ή πες το σε έναν φίλο με Peugeot. Μετράει το ίδιο!
+
+**Καλά και ασφαλή χιλιόμετρα!** 🦁🚗💨
+
+Κατέβαζε την εφαρμογή μόνο από αυτή τη σελίδα.
 
 Οι ενδείξεις είναι βοηθητικές. Δεν αντικαθιστούν τις λυχνίες του αυτοκινήτου ούτε τον έλεγχο από συνεργείο.
 
@@ -40,7 +64,31 @@ Tested on a Peugeot 308 1.6 BlueHDi with a Viecar adapter. Some values may be mi
 2. Open it. If Android asks, allow installs from your browser.
 3. To update, install the new version over the old one without uninstalling.
 
-Free 3-day trial. Only download the app from this page.
+### 🎉 100% free, for everyone!
+
+**Lions OBD2 Monitor** is a labour of love 🔧: many late nights 🌙, countless coffees ☕ and even more test miles 🛣️.
+
+Now it's **yours**. 🎁
+
+✅ No subscriptions<br>
+✅ No locked features<br>
+✅ No expiry date
+
+#### ❤️ Enjoying it? Buy me a coffee!
+
+If the app helped you, you can say thanks with a small donation. 🙏
+
+1. 📱 In the app, go to **Settings → ☕ Buy me a coffee**
+2. ✉️ Send the ready-made email
+3. 💶 I'll reply with my **Revolut** or **IRIS** details
+
+Donations are **completely optional**. The app works exactly the same for everyone. 🤝
+
+⭐ Prefer not to donate? **Star** the [project page](https://github.com/LionsOBD2Monitor/lions-obd2-monitor) or tell a friend with a Peugeot. It means just as much!
+
+**Safe travels!** 🦁🚗💨
+
+Only download the app from this page.
 
 Readings are for information only. They do not replace your car's warning lights or a check by a mechanic.
 
