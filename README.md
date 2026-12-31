@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="Lions OBD2 Monitor" width="100%">
+</p>
+
 # Lions OBD2 Monitor
 
 **[⬇ Κατέβασε την τελευταία έκδοση / Download the latest version](https://github.com/LionsOBD2Monitor/lions-obd2-monitor/releases/latest)**
