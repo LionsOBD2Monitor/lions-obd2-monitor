@@ -81,6 +81,11 @@ If the app helped you, you can say thanks with a small donation. 🙏
 1. 📱 In the app, go to **Settings → ☕ Buy me a coffee**
 2. ✉️ Send the ready-made email
 3. 💶 I'll reply with my **Revolut** or **IRIS** details
+4. Or directly from here → <p align="center">
+  <a href="https://revolut.me/dimitrissouits">
+    <img src="https://img.shields.io/badge/☕_Κέρασέ_με_έναν_καφέ-Revolut-0075EB?style=for-the-badge&logo=revolut&logoColor=white" alt="Κέρασέ με έναν καφέ μέσω Revolut">
+  </a>
+</p>
 
 Donations are **completely optional**. The app works exactly the same for everyone. 🤝
 
