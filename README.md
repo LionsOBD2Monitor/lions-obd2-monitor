@@ -38,6 +38,11 @@
 1. 📱 Άνοιξε την εφαρμογή: **Ρυθμίσεις → ☕ Κέρασέ με έναν καφέ**
 2. ✉️ Στείλε το έτοιμο email
 3. 💶 Θα σου απαντήσω με τα στοιχεία για **Revolut** ή **IRIS**
+4. Ή απευθείας από εδώ → <p align="center">
+  <a href="https://revolut.me/dimitrissouits">
+    <img src="https://img.shields.io/badge/☕_Κέρασέ_με_έναν_καφέ-Revolut-0075EB?style=for-the-badge&logo=revolut&logoColor=white" alt="Κέρασέ με έναν καφέ μέσω Revolut">
+  </a>
+</p>
 
 Η δωρεά είναι **εντελώς προαιρετική**. Η εφαρμογή δουλεύει ακριβώς το ίδιο για όλους. 🤝
 
